@@ -1,0 +1,21 @@
+{
+  "full_decode_ok": true,
+  "duration": 15.573333,
+  "video_size": [
+    [
+      720,
+      1280
+    ]
+  ],
+  "audio_present": true,
+  "black_intervals": [],
+  "audio_levels_db": {
+    "mean_volume": "-19.4",
+    "max_volume": "-2.7"
+  },
+  "file_bytes": 6119876,
+  "all_source_ranges_valid": true,
+  "source_sha256_unchanged": true,
+  "caption_visual_review": "passed: all six key frames inspected; loading-shot caption sits between doors",
+  "product_identity_review": "same white vertical dual-drum desktop model; horizontal gray model excluded"
+}

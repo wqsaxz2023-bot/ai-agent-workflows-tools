@@ -1,0 +1,42 @@
+{
+  "schema_version": "local-preflight-1.0",
+  "source": "$HOME/Documents/Codex/抖音工作流/work/smoke-test/synthetic-reference.mp4",
+  "duration": 6.0,
+  "scene_threshold": 0.3,
+  "detection_colour_space": "rgb24",
+  "audio": "$HOME/Documents/Codex/抖音工作流/work/smoke-test/prepared-rgb/reference-audio.wav",
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 2.0,
+      "duration": 2.0,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/smoke-test/prepared-rgb/video_clips/shot-01.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 2,
+      "start": 2.0,
+      "end": 4.0,
+      "duration": 2.0,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/smoke-test/prepared-rgb/video_clips/shot-02.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 3,
+      "start": 4.0,
+      "end": 6.0,
+      "duration": 2.0,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/smoke-test/prepared-rgb/video_clips/shot-03.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    }
+  ],
+  "status": "awaiting_visual_review_and_owned_assets",
+  "native_draft_generated": false
+}

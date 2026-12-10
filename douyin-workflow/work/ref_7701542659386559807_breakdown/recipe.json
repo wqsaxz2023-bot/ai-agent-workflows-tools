@@ -1,0 +1,542 @@
+{
+  "schema_version": "local-preflight-1.0",
+  "source": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807.mp4",
+  "duration": 91.44,
+  "scene_threshold": 0.3,
+  "detection_colour_space": "rgb24",
+  "audio": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/reference-audio.wav",
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 2.366667,
+      "duration": 2.366667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-01.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 2,
+      "start": 2.366667,
+      "end": 4.3,
+      "duration": 1.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-02.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 3,
+      "start": 4.3,
+      "end": 6.566667,
+      "duration": 2.266667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-03.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 4,
+      "start": 6.566667,
+      "end": 8.0,
+      "duration": 1.433333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-04.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 5,
+      "start": 8.0,
+      "end": 8.366667,
+      "duration": 0.366667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-05.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 6,
+      "start": 8.366667,
+      "end": 12.1,
+      "duration": 3.733333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-06.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 7,
+      "start": 12.1,
+      "end": 13.666667,
+      "duration": 1.566667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-07.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 8,
+      "start": 13.666667,
+      "end": 14.366667,
+      "duration": 0.7,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-08.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 9,
+      "start": 14.366667,
+      "end": 17.4,
+      "duration": 3.033333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-09.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 10,
+      "start": 17.4,
+      "end": 18.966667,
+      "duration": 1.566667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-10.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 11,
+      "start": 18.966667,
+      "end": 21.033333,
+      "duration": 2.066666,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-11.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 12,
+      "start": 21.033333,
+      "end": 24.5,
+      "duration": 3.466667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-12.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 13,
+      "start": 24.5,
+      "end": 28.233333,
+      "duration": 3.733333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-13.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 14,
+      "start": 28.233333,
+      "end": 29.133333,
+      "duration": 0.9,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-14.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 15,
+      "start": 29.133333,
+      "end": 31.8,
+      "duration": 2.666667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-15.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 16,
+      "start": 31.8,
+      "end": 32.9,
+      "duration": 1.1,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-16.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 17,
+      "start": 32.9,
+      "end": 33.4,
+      "duration": 0.5,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-17.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 18,
+      "start": 33.4,
+      "end": 36.5,
+      "duration": 3.1,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-18.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 19,
+      "start": 36.5,
+      "end": 40.4,
+      "duration": 3.9,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-19.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 20,
+      "start": 40.4,
+      "end": 41.1,
+      "duration": 0.7,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-20.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 21,
+      "start": 41.1,
+      "end": 43.033333,
+      "duration": 1.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-21.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 22,
+      "start": 43.033333,
+      "end": 47.733333,
+      "duration": 4.7,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-22.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 23,
+      "start": 47.733333,
+      "end": 48.433333,
+      "duration": 0.7,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-23.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 24,
+      "start": 48.433333,
+      "end": 50.5,
+      "duration": 2.066667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-24.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 25,
+      "start": 50.5,
+      "end": 52.366667,
+      "duration": 1.866667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-25.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 26,
+      "start": 52.366667,
+      "end": 54.3,
+      "duration": 1.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-26.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 27,
+      "start": 54.3,
+      "end": 55.066667,
+      "duration": 0.766667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-27.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 28,
+      "start": 55.066667,
+      "end": 57.166667,
+      "duration": 2.1,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-28.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 29,
+      "start": 57.166667,
+      "end": 59.2,
+      "duration": 2.033333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-29.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 30,
+      "start": 59.2,
+      "end": 62.033333,
+      "duration": 2.833333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-30.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 31,
+      "start": 62.033333,
+      "end": 63.133333,
+      "duration": 1.1,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-31.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 32,
+      "start": 63.133333,
+      "end": 64.233333,
+      "duration": 1.1,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-32.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 33,
+      "start": 64.233333,
+      "end": 64.9,
+      "duration": 0.666667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-33.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 34,
+      "start": 64.9,
+      "end": 66.7,
+      "duration": 1.8,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-34.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 35,
+      "start": 66.7,
+      "end": 67.733333,
+      "duration": 1.033333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-35.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 36,
+      "start": 67.733333,
+      "end": 69.0,
+      "duration": 1.266667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-36.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 37,
+      "start": 69.0,
+      "end": 69.766667,
+      "duration": 0.766667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-37.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 38,
+      "start": 69.766667,
+      "end": 70.7,
+      "duration": 0.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-38.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 39,
+      "start": 70.7,
+      "end": 72.266667,
+      "duration": 1.566667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-39.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 40,
+      "start": 72.266667,
+      "end": 72.7,
+      "duration": 0.433333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-40.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 41,
+      "start": 72.7,
+      "end": 73.633333,
+      "duration": 0.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-41.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 42,
+      "start": 73.633333,
+      "end": 76.4,
+      "duration": 2.766667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-42.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 43,
+      "start": 76.4,
+      "end": 77.9,
+      "duration": 1.5,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-43.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 44,
+      "start": 77.9,
+      "end": 78.833333,
+      "duration": 0.933333,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-44.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 45,
+      "start": 78.833333,
+      "end": 81.866667,
+      "duration": 3.033334,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-45.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 46,
+      "start": 81.866667,
+      "end": 82.333333,
+      "duration": 0.466666,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-46.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 47,
+      "start": 82.333333,
+      "end": 83.7,
+      "duration": 1.366667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-47.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 48,
+      "start": 83.7,
+      "end": 85.966667,
+      "duration": 2.266667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-48.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 49,
+      "start": 85.966667,
+      "end": 86.966667,
+      "duration": 1.0,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-49.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 50,
+      "start": 86.966667,
+      "end": 87.733333,
+      "duration": 0.766666,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-50.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 51,
+      "start": 87.733333,
+      "end": 88.433333,
+      "duration": 0.7,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-51.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 52,
+      "start": 88.433333,
+      "end": 90.433333,
+      "duration": 2.0,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-52.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 53,
+      "start": 90.433333,
+      "end": 91.44,
+      "duration": 1.006667,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/ref_7701542659386559807_breakdown/video_clips/shot-53.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    }
+  ],
+  "status": "awaiting_visual_review_and_owned_assets",
+  "native_draft_generated": false
+}

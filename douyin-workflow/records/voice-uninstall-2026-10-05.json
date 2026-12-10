@@ -1,0 +1,395 @@
+{
+  "authorization": "用户：把其他配音卸载掉",
+  "removed": [
+    {
+      "path": "$HOME/Documents/Codex/抖音工作流/runtime/voices/qwen3-1.7b-customvoice-4bit",
+      "bytes": 2312061404,
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1625226859
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 7344
+        },
+        {
+          "path": "config.json",
+          "bytes": 6058
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 245
+        },
+        {
+          "path": "README.md",
+          "bytes": 1068
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 1671839
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 2776833
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 71786
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 127
+        },
+        {
+          "path": "speech_tokenizer/model.safetensors",
+          "bytes": 682293092
+        },
+        {
+          "path": "speech_tokenizer/config.json",
+          "bytes": 2336
+        },
+        {
+          "path": "speech_tokenizer/configuration.json",
+          "bytes": 76
+        },
+        {
+          "path": "speech_tokenizer/preprocessor_config.json",
+          "bytes": 234
+        },
+        {
+          "path": ".cache/huggingface/CACHEDIR.TAG",
+          "bytes": 191
+        },
+        {
+          "path": ".cache/huggingface/.gitignore",
+          "bytes": 1
+        },
+        {
+          "path": ".cache/huggingface/trees/f35faf19b0cc2160865af64ecf0f22f83d335135.json",
+          "bytes": 1963
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.metadata",
+          "bytes": 124
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.index.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.index.json.metadata",
+          "bytes": 101
+        },
+        {
+          "path": ".cache/huggingface/download/vocab.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/merges.txt.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/tokenizer_config.json.metadata",
+          "bytes": 101
+        },
+        {
+          "path": ".cache/huggingface/download/preprocessor_config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/tokenizer_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/merges.txt.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/generation_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/generation_config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/vocab.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/README.md.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/README.md.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/preprocessor_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/model.safetensors.metadata",
+          "bytes": 125
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/preprocessor_config.json.metadata",
+          "bytes": 101
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/model.safetensors.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/configuration.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/preprocessor_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/configuration.json.lock",
+          "bytes": 0
+        }
+      ],
+      "status": "uninstalled"
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/runtime/voices/qwen3-0.6b-customvoice",
+      "bytes": 2498423008,
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1811626550
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 7344
+        },
+        {
+          "path": "config.json",
+          "bytes": 5853
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 245
+        },
+        {
+          "path": "README.md",
+          "bytes": 1068
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 1671839
+        },
+        {
+          "path": ".gitattributes",
+          "bytes": 1519
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 2776833
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 32289
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 127
+        },
+        {
+          "path": "speech_tokenizer/model.safetensors",
+          "bytes": 682293092
+        },
+        {
+          "path": "speech_tokenizer/config.json",
+          "bytes": 2336
+        },
+        {
+          "path": "speech_tokenizer/configuration.json",
+          "bytes": 76
+        },
+        {
+          "path": "speech_tokenizer/preprocessor_config.json",
+          "bytes": 234
+        },
+        {
+          "path": ".cache/huggingface/CACHEDIR.TAG",
+          "bytes": 191
+        },
+        {
+          "path": ".cache/huggingface/.gitignore",
+          "bytes": 1
+        },
+        {
+          "path": ".cache/huggingface/trees/6415d95f88be018ff9e46813119dc3bc12261328.json",
+          "bytes": 1963
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.metadata",
+          "bytes": 123
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.index.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/.gitattributes.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.index.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/vocab.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/merges.txt.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/tokenizer_config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/preprocessor_config.json.metadata",
+          "bytes": 99
+        },
+        {
+          "path": ".cache/huggingface/download/tokenizer_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/merges.txt.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/generation_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/.gitattributes.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/generation_config.json.metadata",
+          "bytes": 99
+        },
+        {
+          "path": ".cache/huggingface/download/model.safetensors.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/vocab.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/README.md.metadata",
+          "bytes": 101
+        },
+        {
+          "path": ".cache/huggingface/download/README.md.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/preprocessor_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/model.safetensors.metadata",
+          "bytes": 125
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/preprocessor_config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/config.json.metadata",
+          "bytes": 100
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/model.safetensors.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/configuration.json.metadata",
+          "bytes": 101
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/preprocessor_config.json.lock",
+          "bytes": 0
+        },
+        {
+          "path": ".cache/huggingface/download/speech_tokenizer/configuration.json.lock",
+          "bytes": 0
+        }
+      ],
+      "status": "uninstalled"
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/runtime/voices/piper",
+      "bytes": 63206116,
+      "files": [
+        {
+          "path": "zh_CN-huayan-medium.onnx",
+          "bytes": 63201294
+        },
+        {
+          "path": "zh_CN-huayan-medium.onnx.json",
+          "bytes": 4822
+        }
+      ],
+      "status": "uninstalled"
+    }
+  ],
+  "freed_model_bytes": 4873690528,
+  "kept": {
+    "voice": "C 清晰解说",
+    "model": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+    "reference": "$HOME/Documents/Codex/抖音工作流/runtime/voices/selected-C.wav",
+    "instruct": "一位三十岁女性，标准普通话，清晰明亮的解说女声，自然亲切，语速适中。",
+    "seed": 512,
+    "local": true,
+    "selected_by_user": true
+  },
+  "shared_runtime_preserved": true,
+  "previous_audio_video_and_originals_preserved": true,
+  "desktop_launcher_updated": true
+}

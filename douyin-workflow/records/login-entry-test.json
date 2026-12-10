@@ -1,0 +1,11 @@
+{
+  "test": "upstream headed browser login entry only",
+  "collection_attempted": false,
+  "login_completed": false,
+  "login_state_saved": false,
+  "status": "manual_login_required",
+  "message": "等待扫码登录超时（3 秒），请重新运行",
+  "page_count": 0,
+  "page_url": null,
+  "page_title": null
+}

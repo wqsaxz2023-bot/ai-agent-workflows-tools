@@ -1,0 +1,85 @@
+{
+  "status": "approved_and_saved",
+  "saved_at": "2026-10-05T12:35:45+08:00",
+  "approval": "可以，保存正片",
+  "video_count": 6,
+  "output_directory": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片",
+  "archive_directory": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60",
+  "zip": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片_实拍封面与脚本.zip",
+  "media_unchanged_from_approved_review": true,
+  "voice": "C清晰解说女声",
+  "width": 2160,
+  "height": 3840,
+  "fps": "60/1",
+  "pixel_format": "yuv420p10le",
+  "transfer": "arib-std-b67",
+  "cover_embedded_first_second": true,
+  "rows": [
+    {
+      "index": 1,
+      "title": "内衣袜子分开洗",
+      "seconds": 21.3,
+      "frames": 1278,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/01_内衣袜子分开洗/01_内衣袜子分开洗_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/01_内衣袜子分开洗/01_内衣袜子分开洗_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "d5fb001b7ad921704295a358c7e80dd988bd48f3d952c010ea1718e1c141d7a4",
+      "source_quality": "原生4K约60fps",
+      "approved_media_unchanged": true
+    },
+    {
+      "index": 2,
+      "title": "少量小件当天安排",
+      "seconds": 20.667,
+      "frames": 1240,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/02_少量小件当天安排/02_少量小件当天安排_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/02_少量小件当天安排/02_少量小件当天安排_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "b6e6818c5477f9d7398e0b231e1d5900f80e759b34b866b0c4793c169c3283be",
+      "source_quality": "原生4K约60fps",
+      "approved_media_unchanged": true
+    },
+    {
+      "index": 3,
+      "title": "下班少一道手洗家务",
+      "seconds": 19.217,
+      "frames": 1153,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/03_下班少一道手洗家务/03_下班少一道手洗家务_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/03_下班少一道手洗家务/03_下班少一道手洗家务_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "1b8f976972299ab39c00f8a7824cfa6b0dddb670c1969e63ae1c24b6b120e314",
+      "source_quality": "原生4K约60fps",
+      "approved_media_unchanged": true
+    },
+    {
+      "index": 4,
+      "title": "空间先选横竖布局",
+      "seconds": 20.183,
+      "frames": 1211,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/04_空间先选横竖布局/04_空间先选横竖布局_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/04_空间先选横竖布局/04_空间先选横竖布局_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "9cf985d6c5403ace19e502be255585d5a93e22686cb206c2eaa28bda28b6c9d6",
+      "source_quality": "原生4K约60fps",
+      "approved_media_unchanged": true
+    },
+    {
+      "index": 5,
+      "title": "桌面款先确认接管",
+      "seconds": 23.067,
+      "frames": 1384,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/05_桌面款先确认接管/05_桌面款先确认接管_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/05_桌面款先确认接管/05_桌面款先确认接管_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "6592c0812031cf1c0acf3a6c60dc40a4632a0eb051eddb44c815e3ac0d488864",
+      "source_quality": "原生4K约60fps",
+      "approved_media_unchanged": true
+    },
+    {
+      "index": 6,
+      "title": "壁挂款别选错",
+      "seconds": 20.333,
+      "frames": 1220,
+      "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_六条正式成片/06_壁挂款别选错/06_壁挂款别选错_C女声_4K60_含封面_正式成片.mp4",
+      "archive_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-六条-C女声-4K60/06_壁挂款别选错/06_壁挂款别选错_C女声_4K60_含封面_正式成片.mp4",
+      "sha256": "e8d7a2df3eb5ffecefe97c6791afc78aae62914dde6a7dd4e94139ea03f504ca",
+      "source_quality": "含1080p30安装素材，放大与复制帧至4K60",
+      "approved_media_unchanged": true
+    }
+  ]
+}

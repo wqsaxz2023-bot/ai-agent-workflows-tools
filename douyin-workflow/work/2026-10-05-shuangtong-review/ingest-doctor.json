@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.1",
+  "ok": true,
+  "profile": "media",
+  "platform": "macos",
+  "python_executable": "$HOME/Documents/Codex/抖音工作流/runtime/venv/bin/python",
+  "runtime_root": "$HOME/Documents/Codex/抖音工作流/data",
+  "summary": {
+    "pass": 12,
+    "warn": 1,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "id": "python",
+      "label": "Python",
+      "status": "pass",
+      "required": true,
+      "version": "3.13.15",
+      "message": "Python 3.12 or newer is available.",
+      "fix_command": null
+    },
+    {
+      "id": "runtime_directories",
+      "label": "Runtime directories",
+      "status": "pass",
+      "required": true,
+      "version": null,
+      "message": "Runtime directories are writable under $HOME/Documents/Codex/抖音工作流/data.",
+      "fix_command": null
+    },
+    {
+      "id": "package:anyio",
+      "label": "anyio",
+      "status": "pass",
+      "required": true,
+      "version": "4.15.1",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "package:httpx",
+      "label": "httpx",
+      "status": "pass",
+      "required": true,
+      "version": "0.28.1",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "package:loguru",
+      "label": "loguru",
+      "status": "pass",
+      "required": true,
+      "version": "0.7.3",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "package:playwright",
+      "label": "playwright",
+      "status": "pass",
+      "required": true,
+      "version": "1.63.0",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "package:pydantic",
+      "label": "pydantic",
+      "status": "pass",
+      "required": true,
+      "version": "2.13.5",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "chromium",
+      "label": "Playwright Chromium",
+      "status": "pass",
+      "required": true,
+      "version": "Google Chrome for Testing 153.0.8010.12",
+      "message": "Chromium launched successfully: $HOME/Documents/Codex/抖音工作流/runtime/playwright/chromium-1243/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+      "fix_command": null
+    },
+    {
+      "id": "ffmpeg",
+      "label": "ffmpeg",
+      "status": "pass",
+      "required": true,
+      "version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "message": "Executable found: $HOME/Desktop/川科特视频剪辑/runtime/mac/bin/ffmpeg",
+      "fix_command": null
+    },
+    {
+      "id": "ffprobe",
+      "label": "ffprobe",
+      "status": "pass",
+      "required": true,
+      "version": "ffprobe version 9.0.2 Copyright (c) 2007-2026 the FFmpeg developers",
+      "message": "Executable found: $HOME/Desktop/川科特视频剪辑/runtime/mac/bin/ffprobe",
+      "fix_command": null
+    },
+    {
+      "id": "login_state",
+      "label": "Douyin login state",
+      "status": "warn",
+      "required": false,
+      "version": null,
+      "message": "No valid saved session found: $HOME/Documents/Codex/抖音工作流/data/storage/storage_state.json",
+      "fix_command": "'$HOME/Documents/Codex/抖音工作流/runtime/venv/bin/python' -m project.main https://www.douyin.com/user/xxx --force-login"
+    },
+    {
+      "id": "package:faster-whisper",
+      "label": "faster-whisper",
+      "status": "pass",
+      "required": false,
+      "version": "1.2.1",
+      "message": "Package is importable.",
+      "fix_command": null
+    },
+    {
+      "id": "package:python-docx",
+      "label": "python-docx",
+      "status": "pass",
+      "required": false,
+      "version": "1.2.0",
+      "message": "Package is importable.",
+      "fix_command": null
+    }
+  ]
+}

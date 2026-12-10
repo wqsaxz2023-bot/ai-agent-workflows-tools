@@ -1,0 +1,32 @@
+{
+  "schema_version": "local-preflight-1.0",
+  "source": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/reference-douyin-7416517729588415763.mp4",
+  "duration": 18.923991,
+  "scene_threshold": 0.3,
+  "detection_colour_space": "rgb24",
+  "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/douyin-reference-analysis/reference-audio.wav",
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 15.9,
+      "duration": 15.9,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/douyin-reference-analysis/video_clips/shot-01.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    },
+    {
+      "shot": 2,
+      "start": 15.9,
+      "end": 18.923991,
+      "duration": 3.023991,
+      "keyframe": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/douyin-reference-analysis/video_clips/shot-02.jpg",
+      "asset_status": "missing_asset",
+      "voice_status": "pending_script",
+      "playback_rate": 1.0
+    }
+  ],
+  "status": "awaiting_visual_review_and_owned_assets",
+  "native_draft_generated": false
+}

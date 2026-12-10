@@ -1,0 +1,22 @@
+双筒实拍痛点封面｜2026-10-05
+
+原图：用户指定的 IMG_5970.HEIC，位于双桶/02_产品图片/XLB-09_实拍截图。
+制作方式：Mac原生解码副本，内置imagegen工具排版。
+封面标题：内衣袜子 / 还在混洗？
+下方提示：双筒分开洗。
+设计要求：以指定真实照片为背景，保留产品及实际摆放场景；只做封面构图和文字排版，不添加未经确认的功能或健康结论。
+本地预览页已改用本次实拍封面。视频内容、C女声与30秒时长没有变动。
+原照片保留，封面尚待用户审核，未发布。
+
+完整制作提示词：
++Use case: text-overlay / ads-marketing.
+Edit the supplied real photo into a Chinese Douyin vertical video cover, 9:16 portrait. This is the user's specific IMG_5970.HEIC real photo; it has already been decoded to a JPEG preview and is the exact edit target.
+CRITICAL: keep this REAL PHOTO as the entire photographic background. Preserve the actual white vertical dual-drum washer, its precise body shape, side label, two black doors and silver rims, glossy reflections, size relative to neighboring objects, bathroom floor, wall and neighboring appliances. Do not redraw, replace, enhance, isolate or redesign the machine. No product cutout, no studio backdrop, no invented lighting or room, no added objects, no altered product appearance. Use the photo as a pasted locked photographic layer; only uniform scaling and modest crop are permitted to fit 9:16. Honor its upright orientation. The real washer on the RIGHT must remain fully visible including both doors and its base; crop some of the LEFT side first if necessary.
+Goal: an authentic product video thumbnail addressing the viewer's everyday pain point of mixing underwear and socks, rather than a generic product catalogue poster.
+Overlay a restrained dark translucent gradient at the very top so text is readable, without covering the product. Strong high-contrast Chinese bold typography, white first line and warm yellow second line, with subtle dark outline. Main headline placed over the upper wall area, clear of the actual product. Phone-thumbnail readability, comfortable 6% side margins, useful top breathing room. All headline glyphs fully inside the image.
+Exact text, no other text or added numbers:
+main headline first line: "内衣袜子"
+main headline second line: "还在混洗？"
+small simple footer capsule: "双筒分开洗"
+Keep both doors and controls unobscured by text; footer should be on the floor area below the machine, with safe bottom margin. Preserve the original photographed scene, not a generated look. Avoid additional claims, clinical health risks, bacteria illustrations, sterilization percentages, heating temperatures, spin-drying claims, brand/model numbers, fake certification marks, review markers and watermarks.
+The resulting cover should clearly look like THIS supplied real bathroom photo with editorial type on top.

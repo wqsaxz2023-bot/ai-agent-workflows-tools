@@ -1,0 +1,501 @@
+{
+  "status": "saved_with_requested_embedded_cover",
+  "video": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_正式成片_含封面_C女声_4K60_26秒.mp4",
+  "spec": {
+    "width": 2160,
+    "height": 3840,
+    "fps": 60,
+    "frames": 1560,
+    "seconds": 26,
+    "codec": "HEVC Main10",
+    "color": "BT.2020 HLG"
+  },
+  "voice": {
+    "name": "C 清晰解说",
+    "model": "VoxCPM2-4bit",
+    "reference": "$HOME/Documents/Codex/抖音工作流/runtime/voices/selected-C.wav",
+    "local": true,
+    "playback_speed": 1.0,
+    "group_starts": [
+      0.18,
+      6.02,
+      12.43,
+      17.6
+    ]
+  },
+  "user_script": "还在把内衣袜子扔进大洗衣机混洗？细菌交叉感染，越洗越脏！双筒小洗衣机，每桶0.9公斤，内衣袜子分开洗，高温加热除菌，一小时烘干，烘完直接穿，一次只要4升水，省电省水。桌面、壁挂两种装法，怎么放都行。竖版放不下？横版也能选。壁挂款支持甩干",
+  "script_source": "User supplied",
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.2666666666666666,
+      "text": "还在把内衣袜子"
+    },
+    {
+      "start": 1.2666666666666666,
+      "end": 2.966666666666667,
+      "text": "扔进大洗衣机混洗？"
+    },
+    {
+      "start": 2.966666666666667,
+      "end": 4.416666666666667,
+      "text": "细菌交叉感染"
+    },
+    {
+      "start": 4.416666666666667,
+      "end": 6.016666666666667,
+      "text": "越洗越脏！"
+    },
+    {
+      "start": 6.016666666666667,
+      "end": 7.6,
+      "text": "双筒小洗衣机"
+    },
+    {
+      "start": 7.6,
+      "end": 9.116666666666667,
+      "text": "每桶0.9公斤"
+    },
+    {
+      "start": 9.116666666666667,
+      "end": 10.733333333333333,
+      "text": "内衣袜子分开洗"
+    },
+    {
+      "start": 10.733333333333333,
+      "end": 12.433333333333334,
+      "text": "高温加热除菌"
+    },
+    {
+      "start": 12.433333333333334,
+      "end": 13.566666666666666,
+      "text": "一小时烘干"
+    },
+    {
+      "start": 13.566666666666666,
+      "end": 14.266666666666667,
+      "text": "烘完直接穿"
+    },
+    {
+      "start": 14.266666666666667,
+      "end": 16.116666666666667,
+      "text": "一次只要4升水"
+    },
+    {
+      "start": 16.116666666666667,
+      "end": 17.6,
+      "text": "省电省水"
+    },
+    {
+      "start": 17.6,
+      "end": 19.416666666666668,
+      "text": "桌面、壁挂两种装法"
+    },
+    {
+      "start": 19.416666666666668,
+      "end": 20.733333333333334,
+      "text": "怎么放都行"
+    },
+    {
+      "start": 20.733333333333334,
+      "end": 22.116666666666667,
+      "text": "竖版放不下？"
+    },
+    {
+      "start": 22.116666666666667,
+      "end": 23.6,
+      "text": "横版也能选"
+    },
+    {
+      "start": 23.6,
+      "end": 26,
+      "text": "壁挂款支持甩干"
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "frames": 178,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5950.MOV",
+      "source_start": 0.3,
+      "kind": "clothes",
+      "reason": "待洗衣物特写，对应混洗问题；无大洗衣机实拍",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "182400/3041",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/01.mp4"
+    },
+    {
+      "shot": 2,
+      "start": 2.966666666666667,
+      "end": 6.016666666666667,
+      "frames": 183,
+      "source": null,
+      "source_start": null,
+      "kind": "pain",
+      "reason": "用户提供的痛点文案，用文字画面呈现",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": null,
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/02.mp4"
+    },
+    {
+      "shot": 3,
+      "start": 6.016666666666667,
+      "end": 7.6,
+      "frames": 95,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV",
+      "source_start": 2.0,
+      "kind": "vertical",
+      "reason": "白色竖版双筒整机",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "144600/2411",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/03.mp4"
+    },
+    {
+      "shot": 4,
+      "start": 7.6,
+      "end": 9.116666666666667,
+      "frames": 91,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5949.MOV",
+      "source_start": 7.3,
+      "kind": "vertical",
+      "reason": "双门结构，对应每桶容量",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "441600/7363",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/04.mp4"
+    },
+    {
+      "shot": 5,
+      "start": 9.116666666666667,
+      "end": 10.733333333333333,
+      "frames": 97,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5955.MOV",
+      "source_start": 9.0,
+      "kind": "vertical",
+      "reason": "上下桶分别放置衣物",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "481400/8027",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/05.mp4"
+    },
+    {
+      "shot": 6,
+      "start": 10.733333333333333,
+      "end": 13.566666666666666,
+      "frames": 170,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5956.MOV",
+      "source_start": 7.0,
+      "kind": "vertical",
+      "reason": "触控面板展示；并非温度或烘干测试画面",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "22695/379",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/06.mp4"
+    },
+    {
+      "shot": 7,
+      "start": 13.566666666666666,
+      "end": 14.266666666666667,
+      "frames": 42,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5954.MOV",
+      "source_start": 12.0,
+      "kind": "vertical",
+      "reason": "衣物与筒内细节；并非烘干完成的证明画面",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "358800/5983",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/07.mp4"
+    },
+    {
+      "shot": 8,
+      "start": 14.266666666666667,
+      "end": 16.116666666666667,
+      "frames": 111,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5964.MOV",
+      "source_start": 2.5,
+      "kind": "vertical",
+      "reason": "接水口实拍；并非耗水量测量",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "11875/198",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/08.mp4"
+    },
+    {
+      "shot": 9,
+      "start": 16.116666666666667,
+      "end": 17.6,
+      "frames": 89,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV",
+      "source_start": 4.0,
+      "kind": "vertical",
+      "reason": "整机展示",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "144600/2411",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/09.mp4"
+    },
+    {
+      "shot": 10,
+      "start": 17.6,
+      "end": 18.383333333333333,
+      "frames": 47,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV",
+      "source_start": 3.0,
+      "kind": "desktop",
+      "reason": "桌面摆放实拍",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "144600/2411",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/10.mp4"
+    },
+    {
+      "shot": 11,
+      "start": 18.383333333333333,
+      "end": 19.416666666666668,
+      "frames": 62,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_60136DB5-8E1B-4DAC-A188-461B3D2D95EC.MOV",
+      "source_start": 191.0,
+      "kind": "mount-bracket",
+      "reason": "墙面固定支架与紧固螺栓的清楚特写",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": true,
+      "source_video_spec": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "2089200003/69640000",
+        "color_transfer": "bt709",
+        "pix_fmt": "yuv420p"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/11.mp4"
+    },
+    {
+      "shot": 12,
+      "start": 19.416666666666668,
+      "end": 20.733333333333334,
+      "frames": 79,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_CBFD7DD1-389A-4989-A332-F3BF9D2E6D11.MOV",
+      "source_start": 70.4,
+      "kind": "mount-plumbing",
+      "reason": "用户新增壁挂安装素材中的背面接管",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": true,
+      "source_video_spec": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/12.mp4"
+    },
+    {
+      "shot": 13,
+      "start": 20.733333333333334,
+      "end": 22.116666666666667,
+      "frames": 83,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV",
+      "source_start": 1.0,
+      "kind": "vertical",
+      "reason": "竖版机身",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "144600/2411",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/13.mp4"
+    },
+    {
+      "shot": 14,
+      "start": 22.116666666666667,
+      "end": 23.6,
+      "frames": 89,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5958.MOV",
+      "source_start": 3.5,
+      "kind": "horizontal",
+      "reason": "灰色横版双筒实拍，明确区分外观",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": false,
+      "source_video_spec": {
+        "width": 3840,
+        "height": 2160,
+        "avg_frame_rate": "21650/361",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/14.mp4"
+    },
+    {
+      "shot": 15,
+      "start": 23.6,
+      "end": 26,
+      "frames": 144,
+      "source": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_CBFD7DD1-389A-4989-A332-F3BF9D2E6D11.MOV",
+      "source_start": 75.1,
+      "kind": "wallmount",
+      "reason": "用户新增壁挂款安装素材中的整机操作画面；并非甩干实验",
+      "playback_rate": 1.0,
+      "hold_seconds": 0,
+      "spatial_upscale": true,
+      "source_video_spec": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "color_transfer": "arib-std-b67",
+        "pix_fmt": "yuv420p10le"
+      },
+      "piece": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/pieces/15.mp4"
+    }
+  ],
+  "source_hashes": {
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5950.MOV": "1d4ede327ea72b115b478be80046cdd8a7d6095f295e41a68b1b3f9d04f86d80",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV": "293ff6bad36c37ff27054149b2813cb848a45d492a993c17c1e98cc935bf5837",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5949.MOV": "c3fb685ae24a34bb8a3c1c6853fe6b1eeddfe895edce586ced73c2c20577ab33",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5955.MOV": "890418cc6e97c1a1c204ae7e032223eb29cdaff8ef616e65e94729a3a73b96f7",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5956.MOV": "f139b8db5038755bdb7309ae79a04cab8ad7826bae76e219326e4f28c9949017",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5954.MOV": "9aa1cdf491a7e93b641255a07fa7e4a52c22c3627ff5922a4094e0debb8730ad",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5964.MOV": "975b1d66df74ba8989a5c7ee35be8dca62f2c50cf53b1ae21f6a17ec6aeb09d2",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_60136DB5-8E1B-4DAC-A188-461B3D2D95EC.MOV": "3240a3461645f025932399092d69b9ef1d7f0befccc5ac9f85388550fa55bb9f",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_CBFD7DD1-389A-4989-A332-F3BF9D2E6D11.MOV": "c58f4c9f80502dceccfbd4077615accfd463eebe8ba9ec1e7922523dc0959ecf",
+    "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5958.MOV": "7744d9ef40c225564949065f6011cc469561e612f922412f576cdc9eb6edbe37"
+  },
+  "source_unchanged": true,
+  "wallmount_installation_added": true,
+  "new_installation_footage_native_quality": "1080p30, upscaled and frame duplicated into 4K60",
+  "original_approved_video_preserved": true,
+  "reference_media_used": false,
+  "music_used": false,
+  "uploaded": false,
+  "native_jianying_draft_generated": false,
+  "compact_review": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_正式成片_含封面_C女声_26秒_便捷预览.mp4",
+  "trim_reason": "User noticed the approximately five-second silent tail and asked whether 26 seconds is more suitable",
+  "previous_30_second_version_preserved": true,
+  "approval_source": "用户已确认26秒成片并保存；随后明确要求封面图做进视频",
+  "review_watermark_removed": true,
+  "approved_output": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_正式成片_含封面_C女声_4K60_26秒.mp4",
+  "approved_video": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面/双筒_正式成片_含封面_C女声_4K60_26秒.mp4",
+  "cover": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_实拍痛点封面_还在混洗.jpg",
+  "archive_directory": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面",
+  "copies": [
+    {
+      "file": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面/双筒_正式成片_含封面_C女声_4K60_26秒.mp4",
+      "sha256": "9318000eff7661907e16c192dbf567dfe3d16af44a296e4d95960e621e675ecf"
+    },
+    {
+      "file": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面/双筒_正式成片_含封面_C女声_26秒_便捷预览.mp4",
+      "sha256": "36cc967b14327f4c0ffc444dcca2f57bbf3b97bdf215b539fb9daaa0c812bdae"
+    },
+    {
+      "file": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面/双筒_实拍痛点封面_还在混洗.png",
+      "sha256": "b273a601f7e323ac695014ba4d49ebd3ee0fb8c4e31c0d91931aacaa5be11223"
+    }
+  ],
+  "voice_bitstream_matches_approved_preview": true,
+  "full_decode_pass": true,
+  "no_black_frames_detected": true,
+  "original_sources_unchanged": true,
+  "cover_embedded": {
+    "source": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_实拍痛点封面_还在混洗.png",
+    "start": 0,
+    "end": 1,
+    "frames": 60
+  },
+  "verification": {
+    "seconds": 26,
+    "frames": 1560,
+    "fps": 60,
+    "resolution": [
+      2160,
+      3840
+    ],
+    "cover_written_into_video_frames": true,
+    "cover_seconds": 1,
+    "cover_frames": 60,
+    "first_original_shot_remaining_seconds": 1.966667,
+    "audio_bitstream_unchanged": true,
+    "all_picture_packets_after_first_shot_unchanged": true,
+    "decode_pass": true,
+    "no_black_frames_detected": true,
+    "previous_saved_video_preserved": true,
+    "cover": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_实拍痛点封面_还在混洗.png",
+    "final": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_正式成片_含封面_C女声_4K60_26秒.mp4",
+    "preview": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/双筒_正式成片_含封面_C女声_26秒_便捷预览.mp4",
+    "archive": "$HOME/Documents/Codex/抖音工作流/final/2026-10-05-双筒-C女声-26秒-含封面"
+  }
+}

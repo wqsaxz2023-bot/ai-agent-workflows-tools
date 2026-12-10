@@ -1,0 +1,99 @@
+{
+  "repository": "mlx-community/VoxCPM2-4bit",
+  "upstream": "https://github.com/OpenBMB/VoxCPM",
+  "revision": "dc9e5c187858da5f4a13dc4c247e297339216381",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2206
+    },
+    {
+      "path": "config.json",
+      "bytes": 5332
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 2297215329
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 1632
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 3676772
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 4952
+    }
+  ],
+  "total_bytes": 2300906223,
+  "path": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+  "status": "installed_and_selected",
+  "existing_models_preserved": true,
+  "download_seconds": 402.4878533749725,
+  "authorization": "用户此前同意下载更强的约2.3GB免费本地配音模型并试听；要求继续寻找，并指定GitHub项目。",
+  "runtime": "Existing Python 3.13 environment with mlx-audio 0.5.7; no dependency changes",
+  "test_status": "Short local synthesis succeeded on Apple M2 with 8GB unified memory",
+  "sample_peak_memory_gb": 5.85461778,
+  "auditions": [
+    {
+      "label": "A_自然讲解",
+      "file": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v3/voxcpm2-auditions/A_自然讲解.wav",
+      "text": "还在把内衣袜子扔进大洗衣机混洗？双筒小洗衣机，每桶零点九公斤，内衣袜子分开洗。壁挂款支持甩干。",
+      "instruct": "成年女性，标准普通话，中等音高，音色温润有质感。像面对面介绍家电一样自然讲解，轻快清晰，句尾干净，卖点重音清楚。",
+      "seed": 42,
+      "seconds": 9.760166666666667,
+      "sample_rate": 48000,
+      "elapsed_seconds": 23.535265333019197,
+      "peak_memory_gb": 5.357809148,
+      "model": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+      "playback_speed": 1.0,
+      "normalization_gain": 0.873118206753201,
+      "mp3": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/GitHub女声_A_自然讲解.mp3",
+      "review_status": "Awaiting user voice/style selection",
+      "technical_status": "48kHz mono, normal playback speed, finite samples, no silences over 0.65 seconds; Mandarin ASR content reviewed"
+    },
+    {
+      "label": "B_亲切分享",
+      "file": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v3/voxcpm2-auditions/B_亲切分享.wav",
+      "text": "还在把内衣袜子扔进大洗衣机混洗？双筒小洗衣机，每桶零点九公斤，内衣袜子分开洗。壁挂款支持甩干。",
+      "instruct": "年轻成年女性，标准普通话，声音温暖明亮，带着自然微笑。像朋友分享实用家电，语气亲近，节奏轻快紧凑，吐字清楚，气息稳定。",
+      "seed": 123,
+      "seconds": 8.800166666666666,
+      "sample_rate": 48000,
+      "elapsed_seconds": 20.62954058300238,
+      "peak_memory_gb": 5.729837236,
+      "model": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+      "playback_speed": 1.0,
+      "normalization_gain": 0.7431427894944729,
+      "mp3": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/GitHub女声_B_亲切分享.mp3",
+      "review_status": "Awaiting user voice/style selection",
+      "technical_status": "48kHz mono, normal playback speed, finite samples, no silences over 0.65 seconds; Mandarin ASR content reviewed"
+    },
+    {
+      "label": "C_清晰解说",
+      "file": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v3/voxcpm2-auditions/C_简短设定.wav",
+      "text": "还在把内衣袜子扔进大洗衣机混洗？双筒小洗衣机，每桶零点九公斤，内衣袜子分开洗。壁挂款支持甩干。",
+      "instruct": "一位三十岁女性，标准普通话，清晰明亮的解说女声，自然亲切，语速适中。",
+      "seed": 512,
+      "seconds": 9.120166666666666,
+      "sample_rate": 48000,
+      "elapsed_seconds": 21.01497045799624,
+      "peak_memory_gb": 5.85461778,
+      "model": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+      "playback_speed": 1.0,
+      "normalization_gain": 0.7274786964837529,
+      "mp3": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/outputs/GitHub女声_C_清晰解说.mp3",
+      "review_status": "Awaiting user voice/style selection",
+      "technical_status": "48kHz mono, normal playback speed, finite samples, no silences over 0.65 seconds; Mandarin ASR content reviewed"
+    }
+  ],
+  "full_30_second_narration_status": "Generated offline; 30-second 4K60 pending-review video created",
+  "content_review": "Local ASR and silence checks; user listening required for voice acceptance",
+  "selected_voice": "C 清晰解说",
+  "active_config": "$HOME/Documents/Codex/抖音工作流/runtime/active-voice.json",
+  "voice_generation_record": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an/work/shuangtong-v4-c/voice/generation.json"
+}

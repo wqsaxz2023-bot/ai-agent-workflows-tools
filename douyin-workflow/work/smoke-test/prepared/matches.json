@@ -1,0 +1,14 @@
+{
+  "shots": [
+    {
+      "shot": 1,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 2,
+      "status": "missing_asset",
+      "asset": null
+    }
+  ]
+}

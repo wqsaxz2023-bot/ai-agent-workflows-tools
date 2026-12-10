@@ -1,0 +1,124 @@
+{
+  "shots": [
+    {
+      "shot": 1,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 2,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 3,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 4,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 5,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 6,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 7,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 8,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 9,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 10,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 11,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 12,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 13,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 14,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 15,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 16,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 17,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 18,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 19,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 20,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 21,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 22,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 23,
+      "status": "missing_asset",
+      "asset": null
+    },
+    {
+      "shot": 24,
+      "status": "missing_asset",
+      "asset": null
+    }
+  ]
+}

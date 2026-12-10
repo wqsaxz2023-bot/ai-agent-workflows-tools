@@ -1,0 +1,8 @@
+{
+  "issue": "PyAV 19 removed metadata_errors argument used by faster-whisper 1.2.1",
+  "resolution": "Pinned av==16.1.0 only in new ingest venv",
+  "real_reference_transcription_passed": true,
+  "model": "existing local faster-whisper base; no new model download",
+  "source_note": "https://github.com/PyAV-Org/PyAV/releases",
+  "date": "2026-10-05"
+}

@@ -1,0 +1,12 @@
+{
+  "douyin-ingest": {
+    "repo": "ltppp/douyin-ingest",
+    "ref": "v0.3.0",
+    "sha": "4c8e6542f4670235e889c13f043c359d66626f59"
+  },
+  "auto-clip-skills": {
+    "repo": "tentenco/skills",
+    "ref": "main",
+    "sha": "3bfb497adcc129ceda5826270c5950faab8a90f5"
+  }
+}

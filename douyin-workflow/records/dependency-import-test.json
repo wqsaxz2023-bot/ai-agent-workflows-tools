@@ -1,0 +1,8 @@
+{
+  "opencv": "5.0.0",
+  "numpy": "2.5.3",
+  "pillow": "12.3.0",
+  "faster_whisper": "1.2.1",
+  "python_docx": "1.2.0",
+  "ctranslate2": "4.8.2"
+}

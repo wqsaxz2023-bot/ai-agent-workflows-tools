@@ -1,0 +1,13 @@
+{
+  "reference_ingest": true,
+  "reference_id": "7416517729588415763",
+  "reference_body_duration": 15.934,
+  "raw_transcription": true,
+  "local_cached_model_reused": true,
+  "native_preview_generated": true,
+  "preview_duration": 15.573333,
+  "voice_provider": "macOS Tingting draft voice",
+  "source_files_unchanged": true,
+  "status": "awaiting_user_review",
+  "compatibility_fix": "av pinned to 16.1.0 in new ingest environment"
+}

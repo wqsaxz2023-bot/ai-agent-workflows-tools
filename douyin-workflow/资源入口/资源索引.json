@@ -1,0 +1,202 @@
+{
+  "updated_at": "2026-10-07 12:33:18",
+  "voice": {
+    "voice": "C 清晰解说",
+    "model": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+    "reference": "$HOME/Documents/Codex/抖音工作流/runtime/voices/selected-C.wav",
+    "instruct": "一位三十岁女性，标准普通话，清晰明亮的解说女声，自然亲切，语速适中。",
+    "seed": 512,
+    "local": true,
+    "selected_by_user": true
+  },
+  "entries": {
+    "实拍素材库": "$HOME/Desktop/川科特视频剪辑/素材库",
+    "C女声_语音模型": "$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit",
+    "C女声_参考音频.wav": "$HOME/Documents/Codex/抖音工作流/runtime/voices/selected-C.wav",
+    "C女声_当前配置.json": "$HOME/Documents/Codex/抖音工作流/runtime/active-voice.json",
+    "Mac-自然配音.command": "$HOME/Desktop/川科特视频剪辑/Mac-自然配音.command",
+    "双桶洗衣机_代码视频模板": "$HOME/Documents/Codex/2026-10-05/referenced-chatgpt-conversation-this-is-an-2/outputs/双桶洗衣机_代码视频模板",
+    "双桶_产品源模型目录": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/03_参数资料",
+    "0.9kg单滚筒_产品源模型目录": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.9kg单滚筒/03_参数资料",
+    "0.7kg波轮_产品源模型目录": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/03_参数资料",
+    "媒体与转写工具": "$HOME/Documents/Codex/抖音工作流/bin"
+  },
+  "original_footage": [
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5950.MOV",
+      "size": 34033540,
+      "mtime_ns": 1791079000000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5951.MOV",
+      "size": 297654389,
+      "mtime_ns": 1791079043000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5946.MOV",
+      "size": 57186303,
+      "mtime_ns": 1791078542000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5956.MOV",
+      "size": 304761740,
+      "mtime_ns": 1791080006000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_9836.MOV",
+      "size": 38898143,
+      "mtime_ns": 1766284663000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_9837.MOV",
+      "size": 28390175,
+      "mtime_ns": 1766293008000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5957.MOV",
+      "size": 193889905,
+      "mtime_ns": 1791080472000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5955.MOV",
+      "size": 266360979,
+      "mtime_ns": 1791079951000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_9835.MOV",
+      "size": 57845608,
+      "mtime_ns": 1766282213000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5969.MOV",
+      "size": 38775724,
+      "mtime_ns": 1791081613000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_60136DB5-8E1B-4DAC-A188-461B3D2D95EC.MOV",
+      "size": 285302181,
+      "mtime_ns": 1783491945000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5968.MOV",
+      "size": 82247349,
+      "mtime_ns": 1791081586000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5954.MOV",
+      "size": 131537833,
+      "mtime_ns": 1791079744000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5959.MOV",
+      "size": 30884930,
+      "mtime_ns": 1791080537000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5965.MOV",
+      "size": 110642991,
+      "mtime_ns": 1791080928000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5964.MOV",
+      "size": 52333506,
+      "mtime_ns": 1791080863000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5958.MOV",
+      "size": 48486979,
+      "mtime_ns": 1791080518000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5966.MOV",
+      "size": 344115569,
+      "mtime_ns": 1791081140000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5967.MOV",
+      "size": 1036006325,
+      "mtime_ns": 1791081264000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_619B95FE-4F85-4925-B4A8-C84C0E6483FF.MOV",
+      "size": 232738567,
+      "mtime_ns": 1765768804000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5960.MOV",
+      "size": 65351158,
+      "mtime_ns": 1791080544000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5948.MOV",
+      "size": 52929809,
+      "mtime_ns": 1791078583000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/IMG_5949.MOV",
+      "size": 80422466,
+      "mtime_ns": 1791078699000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/双桶/01_原始视频/copy_CBFD7DD1-389A-4989-A332-F3BF9D2E6D11.MOV",
+      "size": 194765221,
+      "mtime_ns": 1765442824000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.9kg单滚筒/01_原始视频/copy_F818FA15-CBD6-447F-8CE9-1793BFD9521F.MOV",
+      "size": 152331632,
+      "mtime_ns": 1765425605000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/uper_video_1766129248102329.MP4",
+      "size": 227364656,
+      "mtime_ns": 1765423511000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5935.MOV",
+      "size": 54950335,
+      "mtime_ns": 1791073573000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5936.MOV",
+      "size": 159123403,
+      "mtime_ns": 1791073598000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5937.MOV",
+      "size": 453142851,
+      "mtime_ns": 1791074202000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5942.MOV",
+      "size": 17892971,
+      "mtime_ns": 1791074542000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5943.MOV",
+      "size": 98741734,
+      "mtime_ns": 1791074601000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5941.MOV",
+      "size": 213718474,
+      "mtime_ns": 1791074489000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5940.MOV",
+      "size": 93489459,
+      "mtime_ns": 1791074394000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5939.MOV",
+      "size": 76450456,
+      "mtime_ns": 1791074350000000000
+    },
+    {
+      "path": "$HOME/Desktop/川科特视频剪辑/素材库/途特洗衣机/0.7kg波轮/01_原始视频/IMG_5938.MOV",
+      "size": 95458751,
+      "mtime_ns": 1791074282000000000
+    }
+  ],
+  "consolidation": "引用原位置；实拍原片不搬动，完全相同的模型副本已改为符号链接。"
+}

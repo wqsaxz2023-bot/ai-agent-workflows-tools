@@ -1,0 +1,254 @@
+[
+ {
+  "name": "C01a_1",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C01a_1.mp4",
+  "in": 0,
+  "out": 0.5,
+  "dur": 0.5
+ },
+ {
+  "name": "C01a_2",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C01a_2.mp4",
+  "in": 0,
+  "out": 0.5,
+  "dur": 0.5
+ },
+ {
+  "name": "C01a_3",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C01a_3.mp4",
+  "in": 0,
+  "out": 0.5,
+  "dur": 0.5
+ },
+ {
+  "name": "C01a_4",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C01a_4.mp4",
+  "in": 0,
+  "out": 0.5,
+  "dur": 0.5
+ },
+ {
+  "name": "C01b",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C01b/C01b_v1.mp4",
+  "in": 3.3,
+  "out": 5.0,
+  "dur": 1.7000000000000002
+ },
+ {
+  "name": "C02",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C02.mp4",
+  "in": 0,
+  "out": 1.2,
+  "dur": 1.2
+ },
+ {
+  "name": "C03",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C03/C03_v1.mp4",
+  "in": 0,
+  "out": 1.9,
+  "dur": 1.9
+ },
+ {
+  "name": "C04",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C04/C04_v1.mp4",
+  "in": 0,
+  "out": 7.4,
+  "dur": 7.4
+ },
+ {
+  "name": "C05",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C05/C05_v1.mp4",
+  "in": 0.5,
+  "out": 5.0,
+  "dur": 4.5
+ },
+ {
+  "name": "C07",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C07/C07_v1.mp4",
+  "in": 0.3,
+  "out": 5.0,
+  "dur": 4.7
+ },
+ {
+  "name": "C08",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C08.mp4",
+  "in": 1.0,
+  "out": 2.2,
+  "dur": 1.2000000000000002
+ },
+ {
+  "name": "C08b",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C08b/C08b_v1.mp4",
+  "in": 0.6,
+  "out": 4.3,
+  "dur": 3.6999999999999997
+ },
+ {
+  "name": "C09a",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C09a/C09a_v1.mp4",
+  "in": 2.6,
+  "out": 5.0,
+  "dur": 2.4
+ },
+ {
+  "name": "C10n",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C10/C10_v2.mp4",
+  "in": 0,
+  "out": 5.0,
+  "dur": 5.0
+ },
+ {
+  "name": "C11",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C11/C11_v1.mp4",
+  "in": 1.8,
+  "out": 5.0,
+  "dur": 3.2
+ },
+ {
+  "name": "C12",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C12/C12_v1.mp4",
+  "in": 1.0,
+  "out": 5.0,
+  "dur": 4.0
+ },
+ {
+  "name": "C12b",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C12b.mp4",
+  "in": 0,
+  "out": 0.9,
+  "dur": 0.9
+ },
+ {
+  "name": "C13",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C13/C13_v1.mp4",
+  "in": 2.0,
+  "out": 4.6,
+  "dur": 2.5999999999999996
+ },
+ {
+  "name": "C14a",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C14/C14_v2.mp4",
+  "in": 0.0,
+  "out": 3.4,
+  "dur": 3.4
+ },
+ {
+  "name": "R1",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R1n.mp4",
+  "in": 0,
+  "out": 2.3,
+  "dur": 2.3
+ },
+ {
+  "name": "C14b",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C14/C14_v2.mp4",
+  "in": 5.7,
+  "out": 7.2,
+  "dur": 1.5
+ },
+ {
+  "name": "R2",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R2.mp4",
+  "in": 0.2,
+  "out": 2.4,
+  "dur": 2.1999999999999997
+ },
+ {
+  "name": "C14c",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C14/C14_v2.mp4",
+  "in": 9.4,
+  "out": 10.0,
+  "dur": 0.5999999999999996
+ },
+ {
+  "name": "C16",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C16/C16_v1.mp4",
+  "in": 2.5,
+  "out": 5.0,
+  "dur": 2.5
+ },
+ {
+  "name": "C17",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C17/C17_v1.mp4",
+  "in": 0.6,
+  "out": 5.0,
+  "dur": 4.4
+ },
+ {
+  "name": "C18",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C18/C18_v1.mp4",
+  "in": 1.0,
+  "out": 3.6,
+  "dur": 2.6
+ },
+ {
+  "name": "C18b",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C18b/C18b_v1.mp4",
+  "in": 0.2,
+  "out": 3.9,
+  "dur": 3.6999999999999997
+ },
+ {
+  "name": "C19",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/stills/C19.mp4",
+  "in": 0.5,
+  "out": 2.17,
+  "dur": 1.67
+ },
+ {
+  "name": "R0",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R0.mp4",
+  "in": 0,
+  "out": 1.2,
+  "dur": 1.2
+ },
+ {
+  "name": "R3",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R3.mp4",
+  "in": 0.8,
+  "out": 4.3,
+  "dur": 3.5
+ },
+ {
+  "name": "R5",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R5.mp4",
+  "in": 2.4,
+  "out": 5.4,
+  "dur": 3.0000000000000004
+ },
+ {
+  "name": "C21",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C21/C21_v1.mp4",
+  "in": 1.6,
+  "out": 4.8,
+  "dur": 3.1999999999999997
+ },
+ {
+  "name": "C22v2",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C22v2/C22v2_v1.mp4",
+  "in": 0.2,
+  "out": 4.0,
+  "dur": 3.8
+ },
+ {
+  "name": "C21t",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C21/C21_v1.mp4",
+  "in": 6.0,
+  "out": 7.8,
+  "dur": 1.7999999999999998
+ },
+ {
+  "name": "C23",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/06_视频片段/C23vo/C23vo_v1.mp4",
+  "in": 0.5,
+  "out": 3.2,
+  "dur": 2.7
+ },
+ {
+  "name": "R6",
+  "src": "$HOME/Documents/ClaudeCodeProjects/五双袜子_小洗衣机广告/07_后期/real/R6b.mp4",
+  "in": 0,
+  "out": 2.12,
+  "dur": 2.12
+ }
+]

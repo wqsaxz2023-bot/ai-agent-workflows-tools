@@ -1,0 +1,16 @@
+{
+  "official_page": "https://www.douyin.com/",
+  "loaded_url": "https://www.douyin.com/",
+  "http_status": 200,
+  "title": "抖音-记录美好生活",
+  "browser_launch": true,
+  "visible_login_labels": 0,
+  "collection_attempted": false,
+  "login_completed": false,
+  "login_state_saved": false,
+  "scope": "official home and manual login entry only",
+  "text_probe_passed": false,
+  "page_shell_rendered": true,
+  "login_button_seen_in_screenshot": true,
+  "visual_verification": "Local screenshot inspected: official Douyin page shell with Login button at top right; feed cards remained loading."
+}

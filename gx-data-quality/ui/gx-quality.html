@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>数据质量检查</title><link rel="stylesheet" href="/gx-quality.css"></head>
+<body data-system="__SYSTEM__">
+<main><a class="back" href="/">← 返回后台</a><p class="eyebrow">GREAT EXPECTATIONS</p><h1>数据质量检查</h1><p id="intro" class="intro"></p>
+<div class="actions"><button id="run" type="button">开始只读检查</button><span id="state" role="status" aria-live="polite">尚未运行</span></div>
+<p class="notice">检查字段完整性、空白值和重复 ID。每类最多检查 300 条，经营日报取近 30 天；这是基础检查，不能替代金额核算、数据真实性及全量审计。检查不会修改业务数据。</p>
+<section id="results" aria-live="polite"></section><p id="checked" class="muted"></p>
+</main>
+__CRM_SCRIPTS__
+<script src="/gx-quality.js" defer></script>
+</body></html>

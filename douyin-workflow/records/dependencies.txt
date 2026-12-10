@@ -1,0 +1,1 @@
+分离环境记录：dependencies-ingest.txt（采集、转写、Word）与 dependencies-clipping.txt（OpenCV、NumPy、Pillow）。

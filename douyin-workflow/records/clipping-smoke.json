@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "reference_kind": "synthetic red/green/blue video and tone; no product footage",
+  "duration": 6.0,
+  "shots": 3,
+  "keyframes": 3,
+  "audio_extraction": true,
+  "original_unchanged": true,
+  "existing_output_overwrite_refused": true,
+  "recipe_generated": true,
+  "missing_assets_explicit": true,
+  "native_draft_generated": false,
+  "native_draft_open_test": "not run; runnable Jianying application not found",
+  "test_issue_resolved": "RGB scene scoring detects color cuts missed by luma-only scoring",
+  "dependency_isolation": "OpenCV and PyAV run in separate virtual environments"
+}

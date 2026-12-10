@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "audio_file": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/reference-audio/7416517729588415763.speech.mp3",
+  "language": "zh",
+  "duration": 15.9346875,
+  "model": "$HOME/Desktop/川科特视频剪辑/runtime/whisper-cache/hub/models--Systran--faster-whisper-base/snapshots/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.84,
+      "text": "对 这个就是用来洗内裤挖子的洗小剑的"
+    },
+    {
+      "id": 2,
+      "start": 3.84,
+      "end": 5.08,
+      "text": "然后的话可以"
+    },
+    {
+      "id": 3,
+      "start": 5.08,
+      "end": 6.52,
+      "text": "因为它现在在烘干"
+    },
+    {
+      "id": 4,
+      "start": 6.52,
+      "end": 8.32,
+      "text": "这个是洗脱烘一体的"
+    },
+    {
+      "id": 5,
+      "start": 8.32,
+      "end": 9.68,
+      "text": "然后你可以一个统用"
+    },
+    {
+      "id": 6,
+      "start": 9.68,
+      "end": 10.92,
+      "text": "也可以两个统一起去用"
+    },
+    {
+      "id": 7,
+      "start": 10.92,
+      "end": 11.96,
+      "text": "像小朋友的衣服"
+    },
+    {
+      "id": 8,
+      "start": 11.96,
+      "end": 13.08,
+      "text": "也可以直接分开"
+    },
+    {
+      "id": 9,
+      "start": 13.08,
+      "end": 13.84,
+      "text": "多少钱啊"
+    },
+    {
+      "id": 10,
+      "start": 13.84,
+      "end": 15.76,
+      "text": "多少钱的话你量我直播钱"
+    }
+  ]
+}

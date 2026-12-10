@@ -1,0 +1,6 @@
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/01.mp4'
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/02.mp4'
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/03.mp4'
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/04.mp4'
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/05.mp4'
+file '$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/preview-pieces/06.mp4'

@@ -1,0 +1,44 @@
+[
+  {
+    "shot": 1,
+    "text": "小件衣物，你会分开洗吗？",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/01.aiff",
+    "duration": 2.39737,
+    "provider": "macOS built-in Tingting voice"
+  },
+  {
+    "shot": 2,
+    "text": "看看这台上下双筒桌面款。",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/02.aiff",
+    "duration": 2.572789,
+    "provider": "macOS built-in Tingting voice"
+  },
+  {
+    "shot": 3,
+    "text": "小件衣物，放进对应的桶里。",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/03.aiff",
+    "duration": 2.536689,
+    "provider": "macOS built-in Tingting voice"
+  },
+  {
+    "shot": 4,
+    "text": "门边面板，近一点看看。",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/04.aiff",
+    "duration": 2.213016,
+    "provider": "macOS built-in Tingting voice"
+  },
+  {
+    "shot": 5,
+    "text": "想看更多细节？",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/05.aiff",
+    "duration": 1.398912,
+    "provider": "macOS built-in Tingting voice"
+  },
+  {
+    "shot": 6,
+    "text": "留言告诉我。",
+    "audio": "$HOME/Documents/Codex/抖音工作流/work/2026-10-05-shuangtong-review/voice/06.aiff",
+    "duration": 1.121678,
+    "provider": "macOS built-in Tingting voice"
+  }
+]

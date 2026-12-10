@@ -1,0 +1,17 @@
+{
+  "installed": true,
+  "workspace": "$HOME/Documents/Codex/抖音工作流",
+  "skills": [
+    "douyin-content-ingest",
+    "douyin-script-rewriter",
+    "codex-auto-clip-workflow"
+  ],
+  "real_ingest_tested": false,
+  "login_entry_tested": true,
+  "local_clipping_preflight_tested": true,
+  "native_draft_generated": false,
+  "whisper_model_downloaded": false,
+  "tts_configured": false,
+  "publish_module_installed": false,
+  "user_scope": "login entry only"
+}

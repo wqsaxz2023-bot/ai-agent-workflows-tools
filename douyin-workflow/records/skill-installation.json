@@ -1,0 +1,44 @@
+[
+  {
+    "skill": "douyin-content-ingest",
+    "location": "$HOME/.codex/skills/douyin-content-ingest",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "a74cf7cbd56f12d4671222ad3880cda8036d2386ac907f7f336004efe77c9cef"
+  },
+  {
+    "skill": "douyin-script-rewriter",
+    "location": "$HOME/.codex/skills/douyin-script-rewriter",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "8ed3c27e98b2b1c7af71ef42ae443be7e5ca9a8384c3b8ee405cefd9c9d7848b"
+  },
+  {
+    "skill": "codex-auto-clip-workflow",
+    "location": "$HOME/.codex/skills/codex-auto-clip-workflow",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "7447e3d630dda6a856f52416758c08a33b9ad3f3762220f75a2aa3da6072f6ac"
+  },
+  {
+    "skill": "douyin-content-ingest",
+    "location": "$HOME/.claude/skills/douyin-content-ingest",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "a74cf7cbd56f12d4671222ad3880cda8036d2386ac907f7f336004efe77c9cef"
+  },
+  {
+    "skill": "douyin-script-rewriter",
+    "location": "$HOME/.claude/skills/douyin-script-rewriter",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "8ed3c27e98b2b1c7af71ef42ae443be7e5ca9a8384c3b8ee405cefd9c9d7848b"
+  },
+  {
+    "skill": "codex-auto-clip-workflow",
+    "location": "$HOME/.claude/skills/codex-auto-clip-workflow",
+    "upstream_files_verified_before_local_note": true,
+    "local_change": "Mac entry point note in SKILL.md",
+    "skill_sha256": "7447e3d630dda6a856f52416758c08a33b9ad3f3762220f75a2aa3da6072f6ac"
+  }
+]
